@@ -1,0 +1,108 @@
+[
+  {
+    "codigo": "A150",
+    "modelo": "Embraer E150",
+    "tipo": "Comercial",
+    "capacidade": 150,
+    "alcance": 5000,
+    "pecas": [
+      {
+        "nome": "Turbina",
+        "tipo": "Importada",
+        "fornecedor": "Safran",
+        "status": "Em produção"
+      }
+    ],
+    "etapas": [
+      {
+        "nome": "envio ao destino",
+        "prazo": "2026-10-30",
+        "status": "Em andamento",
+        "funcionarios": [
+          {
+            "id": 1,
+            "nome": "gio",
+            "telefone": "123",
+            "endereco": "12",
+            "usuario": "gio",
+            "senha": "123",
+            "nivelPermissao": "Administrador"
+          }
+        ]
+      }
+    ],
+    "testes": [
+      {
+        "tipo": "Elétrico",
+        "resultado": "Aprovado"
+      }
+    ]
+  },
+  {
+    "codigo": "A155",
+    "modelo": "A155",
+    "tipo": "Militar",
+    "capacidade": 122,
+    "alcance": 155,
+    "pecas": [
+      {
+        "nome": "Asa",
+        "tipo": "Nacional",
+        "fornecedor": "Embraer",
+        "status": "Em transporte"
+      }
+    ],
+    "etapas": [],
+    "testes": [
+      {
+        "tipo": "Aerodinâmico",
+        "resultado": "Aprovado"
+      }
+    ]
+  },
+  {
+    "codigo": "A156",
+    "modelo": "A156",
+    "tipo": "Militar",
+    "capacidade": 200,
+    "alcance": 2000,
+    "pecas": [
+      {
+        "nome": "Motor",
+        "tipo": "Nacional",
+        "fornecedor": "Embraer",
+        "status": "Em produção"
+      },
+      {
+        "nome": "Asa",
+        "tipo": "Importada",
+        "fornecedor": "Boeing",
+        "status": "Pronta"
+      }
+    ],
+    "etapas": [
+      {
+        "nome": "Envio",
+        "prazo": "2026-05-07",
+        "status": "Em andamento",
+        "funcionarios": []
+      },
+      {
+        "nome": "recebimento",
+        "prazo": "2026-08-07",
+        "status": "Pendente",
+        "funcionarios": []
+      }
+    ],
+    "testes": [
+      {
+        "tipo": "Elétrico",
+        "resultado": "Aprovado"
+      },
+      {
+        "tipo": "Aerodinâmico",
+        "resultado": "Reprovado"
+      }
+    ]
+  }
+]

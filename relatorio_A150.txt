@@ -1,0 +1,18 @@
+
+===== RELATÓRIO FINAL =====
+Cliente: Embraer
+Data de entrega: 01/11/2026
+Aeronave: Embraer E150 (A150)
+Tipo: Comercial
+Capacidade: 150
+Alcance: 1500 km
+
+--- Peças ---
+Turbina - Em produção
+--- Etapas ---
+envio ao destino: Em andamento
+
+--- Testes ---
+Elétrico: Aprovado
+
+============================

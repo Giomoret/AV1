@@ -1,0 +1,22 @@
+
+===== RELATÓRIO FINAL =====
+Cliente: Gerson
+Data de entrega: 09/04/2026
+Aeronave: A156 (A156)
+Tipo: Militar
+Capacidade: 200
+Alcance: 2000 km
+
+--- Peças ---
+Motor - Em produção
+Asa - Pronta
+
+--- Etapas ---
+Envio: Em andamento
+recebimento: Pendente
+
+--- Testes ---
+Elétrico: Aprovado
+Aerodinâmico: Reprovado
+
+============================

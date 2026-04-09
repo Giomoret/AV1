@@ -1,0 +1,19 @@
+
+===== RELATÓRIO FINAL =====
+Cliente: Boeing
+Data de entrega: 09/04/2026
+Aeronave: A155 (A155)
+Tipo: Militar
+Capacidade: 122
+Alcance: 155 km
+
+--- Peças ---
+Asa - Em transporte
+
+--- Etapas ---
+
+
+--- Testes ---
+Aerodinâmico: Aprovado
+
+============================
