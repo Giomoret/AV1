@@ -1,138 +1,92 @@
-# AV1 - Programação Orientada a Objetos
-Aqui está um README adequado para o trabalho acadêmico:
-
 ```markdown
-# Aerocode - Sistema de Gestão de Produção de Aeronaves
+# ✈️ Aerocode - Gestão Aeronáutica (AV1)
 
-Sistema desenvolvido em TypeScript para gerenciar o processo de produção de aeronaves, desde o cadastro inicial até a entrega final ao cliente.
+O **Aerocode** é um sistema CLI (Command Line Interface) construído em TypeScript. Ele gerencia todo o ciclo de vida de produção de aeronaves, desde o cadastro de peças até a aprovação nos testes finais de qualidade.
 
-Desenvolvido como primeiro produto da empresa fictícia **Aerocode**, para a disciplina de Programação Orientada a Objetos do curso Análise e Desenvolvimento de Sistemas da **FATec São José dos Campos**.
-
----
-
-## Tecnologias Utilizadas
-
-- **TypeScript** — linguagem principal do projeto
-- **Node.js** — ambiente de execução
-- **readline-sync** — leitura de inputs no terminal
-- **fs (File System)** — persistência de dados em arquivos de texto
+Projeto desenvolvido para a disciplina de Programação Orientada a Objetos (POO) do curso de Análise e Desenvolvimento de Sistemas da **Fatec São José dos Campos**.
 
 ---
 
-## Requisitos
+## ⚙️ Principais Funcionalidades
 
-- Node.js v18 ou superior
-- npm v8 ou superior
-- Compatível com:
-  - Windows 10 ou superior
-  - Linux Ubuntu 24.04 ou superior
-  - Distribuições Linux derivadas do Ubuntu
+- **Controle de Acesso:** Autenticação baseada em perfis (Admin, Engenheiro, Operador).
+- **Linha de Montagem:** Etapas de produção com validação lógica (proíbe pular fases).
+- **Gestão de Inventário:** Controle do status de peças nacionais e importadas.
+- **Auditoria e Qualidade:** Aplicação de testes físicos, elétricos e aerodinâmicos.
+- **Banco de Dados Local:** Persistência automática utilizando arquivos de texto (`.txt`).
 
 ---
 
-## Instalação
+## 💻 Stack Tecnológica
 
-Clone o repositório:
+- **Linguagem:** TypeScript (POO e Tipagem Estática)
+- **Ambiente:** Node.js (v18+)
+- **Bibliotecas:** `readline-sync` (Inputs) e `fs` (File System nativo)
+
+---
+
+## 🚀 Como Rodar o Projeto
+
+**1. Instalação:**
 ```bash
-git clone https://github.com/Giomoret/AV1
-cd src
-```
-
-Instale as dependências:
-```bash
+git clone [https://github.com/Giomoret/AV1.git](https://github.com/Giomoret/AV1.git)
+cd AV1/src
 npm install
-
 npm install typescript ts-node --save-dev
 ```
 
-Compile o TypeScript:
-```bash
-npx tsc
-```
-
----
-
-## Como Executar
-
-```bash
-node dist/main.js
-```
-
-Ou, se preferir rodar direto sem compilar (modo desenvolvimento):
+**2. Execução (Desenvolvimento):**
 ```bash
 npx ts-node src/main.ts
 ```
 
----
-
-## Funcionalidades
-
-- Cadastro e autenticação de funcionários com níveis de permissão
-- Cadastro de aeronaves com código único
-- Gerenciamento de peças associadas às aeronaves
-- Controle de etapas de produção com ordem lógica
-- Registro de testes (elétrico, hidráulico e aerodinâmico)
-- Vinculação de funcionários a etapas de produção
-- Geração de relatório final em arquivo `.txt`
-- Persistência de dados em arquivos de texto
-
----
-
-## Níveis de Permissão
-
-| Nível | Cadastrar Aeronave | Listar Aeronaves | Gerenciar Usuários |
-|---|---|---|---|
-| Administrador | ✅ | ✅ | ✅ |
-| Engenheiro | ✅ | ✅ | ❌ |
-| Operador | ❌ | ✅ | ❌ |
-
----
-
-## Estrutura do Projeto
-
-```
-aerocode/
-├── src/
-│   ├── enums/
-│   │   └── enums.ts          # Enumerações do sistema
-│   ├── models/
-│   │   ├── aeronave.ts       # Classe Aeronave
-│   │   ├── etapa.ts          # Classe Etapa
-│   │   ├── funcionario.ts    # Classe Funcionario
-│   │   ├── peca.ts           # Classe Peca
-│   │   ├── relatorio.ts      # Classe Relatorio
-│   │   └── teste.ts          # Classe Teste
-│   ├── utils/
-│   │   └── arquivo.ts        # Utilitário de persistência
-│   └── main.ts               # Ponto de entrada do sistema
-├── dist/                     # Arquivos compilados (gerado automaticamente)
-├── aeronaves.txt             # Dados das aeronaves cadastradas
-├── funcionarios.txt          # Dados dos funcionários cadastrados
-├── relatorio_*.txt           # Relatórios gerados por aeronave
-├── package.json
-└── tsconfig.json
+**3. Execução (Produção):**
+```bash
+npx tsc
+node dist/main.js
 ```
 
 ---
 
-## Enumerações
+## 🔐 Matriz de Permissões
 
-| Enum | Valores |
-|---|---|
-| TipoAeronave | COMERCIAL, MILITAR |
-| TipoPeca | NACIONAL, IMPORTADA |
-| StatusPeca | EM_PRODUCAO, EM_TRANSPORTE, PRONTA |
-| StatusEtapa | PENDENTE, ANDAMENTO, CONCLUIDA |
-| NivelPermissao | ADMINISTRADOR, ENGENHEIRO, OPERADOR |
-| TipoTeste | ELETRICO, HIDRAULICO, AERODINAMICO |
-| ResultadoTeste | APROVADO, REPROVADO |
+| Perfil | Criar Aeronave | Listar Frota | Gerir Usuários |
+| :--- | :---: | :---: | :---: |
+| **Admin** | ✅ | ✅ | ✅ |
+| **Engenheiro** | ✅ | ✅ | ❌ |
+| **Operador** | ❌ | ✅ | ❌ |
 
 ---
 
-## Professor
+## 📂 Arquitetura do Código
 
-Gerson Penha
+```text
+📦 aerocode
+ ┣ 📂 src
+ ┃ ┣ 📂 enums     # Tipos e Status (Aeronave, Peça, etc)
+ ┃ ┣ 📂 models    # Classes (Aeronave, Etapa, Funcionario)
+ ┃ ┣ 📂 utils     # Manipulação de arquivos (I/O)
+ ┃ ┗ 📜 main.ts   # Ponto de partida da aplicação
+ ┣ 📂 dist        # Código transpilado para JS
+ ┣ 📜 *.txt       # Arquivos de persistência de dados
+ ┣ 📜 package.json
+ ┗ 📜 tsconfig.json
+```
 
-## Autor
+---
 
-Giovanni Moretto — Fatec São José dos Campos, 2026
+## 📌 Dicionário de Status (Enums)
+
+Para manter o código seguro e padronizado, utilizamos os seguintes enumeradores:
+
+- **Aeronave:** `COMERCIAL`, `MILITAR`
+- **Origem da Peça:** `NACIONAL`, `IMPORTADA`
+- **Status da Peça:** `PRODUCAO`, `TRANSPORTE`, `PRONTA`
+- **Status da Etapa:** `PENDENTE`, `ANDAMENTO`, `CONCLUIDA`
+- **Tipos de Teste:** `ELETRICO`, `HIDRAULICO`, `AERODINAMICO`
+- **Laudo do Teste:** `APROVADO`, `REPROVADO`
+
+---
+**Professor:** Gerson Penha  
+**Autor:** Giovanni Moretto — Fatec SJC, 2026
+```
