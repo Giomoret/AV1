@@ -1,7 +1,7 @@
 ```markdown
 # ✈️ Aerocode - Gestão Aeronáutica (AV1)
 
-O **Aerocode** é um sistema CLI (Command Line Interface) construído em TypeScript. Ele gerencia todo o ciclo de vida de produção de aeronaves, desde o cadastro de peças até a aprovação nos testes finais de qualidade.
+O Aerocode é um sistema CLI (Command Line Interface) construído em TypeScript. Ele gerencia todo o ciclo de vida de produção de aeronaves, desde o cadastro de peças até a aprovação nos testes finais de qualidade.
 
 Projeto desenvolvido para a disciplina de Programação Orientada a Objetos (POO) do curso de Análise e Desenvolvimento de Sistemas da **Fatec São José dos Campos**.
 
@@ -9,25 +9,25 @@ Projeto desenvolvido para a disciplina de Programação Orientada a Objetos (POO
 
 ## ⚙️ Principais Funcionalidades
 
-- **Controle de Acesso:** Autenticação baseada em perfis (Admin, Engenheiro, Operador).
-- **Linha de Montagem:** Etapas de produção com validação lógica (proíbe pular fases).
-- **Gestão de Inventário:** Controle do status de peças nacionais e importadas.
-- **Auditoria e Qualidade:** Aplicação de testes físicos, elétricos e aerodinâmicos.
-- **Banco de Dados Local:** Persistência automática utilizando arquivos de texto (`.txt`).
+- Controle de Acesso: Autenticação baseada em perfis (Admin, Engenheiro, Operador).
+- Linha de Montagem: Etapas de produção com validação lógica (proíbe pular fases).
+- Gestão de Inventário: Controle do status de peças nacionais e importadas.
+- Auditoria e Qualidade: Aplicação de testes físicos, elétricos e aerodinâmicos.
+- Banco de Dados Local: Persistência automática utilizando arquivos de texto (`.txt`).
 
 ---
 
 ## 💻 Stack Tecnológica
 
-- **Linguagem:** TypeScript (POO e Tipagem Estática)
-- **Ambiente:** Node.js (v18+)
-- **Bibliotecas:** `readline-sync` (Inputs) e `fs` (File System nativo)
+- Linguagem: TypeScript (POO e Tipagem Estática)
+- Ambiente: Node.js (v18+)
+- Bibliotecas: `readline-sync` (Inputs) e `fs` (File System nativo)
 
 ---
 
 ## 🚀 Como Rodar o Projeto
 
-**1. Instalação:**
+1. Instalação:
 ```bash
 git clone [https://github.com/Giomoret/AV1.git](https://github.com/Giomoret/AV1.git)
 cd AV1/src
@@ -50,7 +50,7 @@ node dist/main.js
 
 ## 🔐 Matriz de Permissões
 
-| Perfil | Criar Aeronave | Listar Frota | Gerir Usuários |
+| Perfil | Criar Aeronave | Listar Aeronaves | Gerir Usuários |
 | :--- | :---: | :---: | :---: |
 | **Admin** | ✅ | ✅ | ✅ |
 | **Engenheiro** | ✅ | ✅ | ❌ |
