@@ -53,7 +53,7 @@ node dist/main.js
 
 ## 🔐 Matriz de Permissões
 
-| Perfil | Criar Aeronave | Listar Frota | Gerir Usuários |
+| Perfil | Criar Aeronave | Listar Aeronaves | Gerir Usuários |
 | :--- | :---: | :---: | :---: |
 | **Admin** | ✅ | ✅ | ✅ |
 | **Engenheiro** | ✅ | ✅ | ❌ |
